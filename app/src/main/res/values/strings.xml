@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CraftBot</string>
+    <string name="accessibility_service_label">CraftBot — لمس تلقائي لماين كرافت</string>
+    <string name="accessibility_service_description">يسمح لتطبيق CraftBot بتنفيذ نقرات وسحبات تلقائية داخل لعبة Minecraft لتنفيذ خطوات السبيد رن من الخشب حتى الدايموند، مع إمكانية الإيقاف الفوري في أي لحظة.</string>
+    <string name="notification_channel_bot_name">حالة بوت CraftBot</string>
+    <string name="notification_channel_bot_desc">إشعار مستمر لإبقاء الشريط العائم وبوت السبيد رن نشطاً فوق اللعبة</string>
+    <string name="notification_overlay_title">CraftBot نشط فوق الشاشة</string>
+    <string name="notification_overlay_text">اضغط لفتح لوحة التحكم أو إيقاف البوت فوراً</string>
+    <string name="action_stop_bot">إيقاف فوري</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_stages">المراحل</string>
+    <string name="nav_calibrate">المعايرة</string>
+    <string name="nav_logs">السجل</string>
+</resources>

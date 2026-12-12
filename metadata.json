@@ -1,0 +1,6 @@
+{
+  "name": "CraftBot",
+  "description": "بوت سبيد رن لماين كرافت الجوال يعمل فوق الشاشة مع صلاحيات اللمس والتعرف على العالم من الخشب حتى الدايموند.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
